@@ -30,3 +30,14 @@
 *.exe
 *.out
 *.app
+# Visual Studio
+.vs/
+
+# IntelliSense cache
+*.ipch
+
+# Build outputs (genel iyi pratik)
+Debug/
+Release/
+x64/
+x86/
